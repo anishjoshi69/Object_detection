@@ -1,0 +1,12 @@
+ultralytics
+opencv-python
+numpy
+torch
+torchvision
+pillow
+pyyaml
+scipy
+psutil
+matplotlib
+
+#Please run: pip install -r requirements.txt
